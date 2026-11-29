@@ -1,0 +1,6 @@
+# Python 3.14 (pygame has no build for 3.15 yet). pygame-ce replaces pygame;
+# do NOT also install "pygame" (same import name).
+pygame-ce==2.5.8
+requests==2.34.2
+Flask==3.1.3
+PyATEMMax==1.0b9

@@ -1,0 +1,11 @@
+# Python / macOS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Per-machine files (never upload)
+# - passwords (settings page + default camera login)
+ptz_local.json
+# - cameras, ATEM IP, buttons, speeds for THIS machine (holds camera passwords)
+ptz_config.json
